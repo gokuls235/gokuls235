@@ -1,7 +1,7 @@
 # Hi there, I'm Gokul S! 👋
 
 🎓 **Master of Computer Applications (MCA)** – Hindusthan College of Engineering and Technology, Coimbatore  
-🎓 **Bachelor of Commerce with computer applications (B.com CA)** - Sri Krishna Adithya College of Arts and Science
+🎓 **Bachelor of Commerce with Computer Applications (B.Com CA)** – Sri Krishna Adithya College of Arts and Science  
 💻 **Aspiring QA Analyst | Data Analyst | Web Developer | Python Programmer**
 
 ---
@@ -16,9 +16,6 @@ Eager to contribute skills in software testing, data-driven insights, and modern
 
 ### 👨‍💻 Programming & Scripting
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### 🌐 Web Development
@@ -34,28 +31,31 @@ Eager to contribute skills in software testing, data-driven insights, and modern
 ### 📊 Data & Analytics
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ### ☁️ Tools & Platforms
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-0078d7?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 🚀 Projects
-- 🎥 **AI-Powered Fake Movie Review Detector** – Built with NLP & Machine Learning to detect and filter fake reviews.  
-- 🔦 **IoT-Based Automatic Vehicle Headlight Dimmer** – Developed using Arduino, LDR sensors, and LEDs to improve driving safety.  
+## 🚀 Projects
+- 📊 **E-Commerce Sales Analytics Dashboard** – Built an interactive Power BI dashboard to explore sales, profit, orders, products, and customer data. Includes Executive Overview, Product Analysis, Advanced Analysis, Customer Analysis, and Customer Purchase History pages. [View project](https://github.com/gokuls235/superstore-power-bi)
+- 🎥 **AI-Powered Fake Movie Review Detector** – Built with NLP and machine learning to detect and filter fake reviews.
+- 🔦 **IoT-Based Automatic Vehicle Headlight Dimmer** – Developed using Arduino, LDR sensors, and LEDs to improve driving safety.
 
 ---
 
 ## 📜 Certifications
-- ✔️ Udemy – C Programming for Beginners  
-- ✔️ Coursera – Excel Skills for Data Analysis & Visualization  
-- ✔️ Google – Digital Marketing (SEO, SEM, Online Ads)  
-- ✔️ Foundations of Cybersecurity  
-- ✔️ NPTEL – Programming in Java  
-- ✔️ NPTEL – Fundamentals of Artificial Intelligence  
+- ✔️ Coursera – Excel Skills for Data Analysis & Visualization
+- ✔️ Google – Digital Marketing (SEO, SEM, Online Ads)
+- ✔️ Foundations of Cybersecurity
+- ✔️ NPTEL – Programming in Java
+- ✔️ NPTEL – Fundamentals of Artificial Intelligence
 
 ---
 
@@ -64,7 +64,7 @@ Eager to contribute skills in software testing, data-driven insights, and modern
 🔍 Analytical Thinking  
 🔄 Adaptability  
 🎯 Attention to Detail  
-🤝 Skilled in Client Interaction & Technical Troubleshooting  
+🤝 Skilled in Client Interaction & Technical Troubleshooting
 
 ---
 
@@ -79,8 +79,8 @@ Eager to contribute skills in software testing, data-driven insights, and modern
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gokuls235&show_icons=true&theme=radical)  
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gokuls235&layout=compact&theme=radical)  
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=gokuls235&theme=radical)  
-![Trophies](https://github-profile-trophy.vercel.app/?username=gokuls235&theme=radical&no-frame=true&row=1&column=6)  
+![Trophies](https://github-profile-trophy.vercel.app/?username=gokuls235&theme=radical&no-frame=true&row=1&column=6)
 
 ---
 
-⭐️ *“Code, Test, Break, Fix, Repeat – that’s how quality is built.”*  
+⭐️ *“Code, Test, Break, Fix, Repeat – that’s how quality is built.”*
