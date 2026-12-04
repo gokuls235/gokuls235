@@ -43,8 +43,7 @@ Eager to contribute skills in software testing, data-driven insights, and modern
 ---
 
 ## 🚀 Projects
-## 🚀 Projects
-- 📊 **E-Commerce Sales Analytics Dashboard** – Built an interactive Power BI dashboard to explore sales, profit, orders, products, and customer data. Includes Executive Overview, Product Analysis, Advanced Analysis, Customer Analysis, and Customer Purchase History pages. [View project](https://github.com/gokuls235/superstore-power-bi)
+- 📊 **E-Commerce Sales Analytics Dashboard** – Built an interactive Power BI dashboard to explore sales, profit, orders, products, and customers. Includes Executive Overview, Product Analysis, Advanced Analysis, Customer Analysis, and Customer Purchase History pages. [View project](https://github.com/gokuls235/superstore-power-bi)
 - 🎥 **AI-Powered Fake Movie Review Detector** – Built with NLP and machine learning to detect and filter fake reviews.
 - 🔦 **IoT-Based Automatic Vehicle Headlight Dimmer** – Developed using Arduino, LDR sensors, and LEDs to improve driving safety.
 
@@ -76,9 +75,9 @@ Eager to contribute skills in software testing, data-driven insights, and modern
 ---
 
 ## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gokuls235&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gokuls235&layout=compact&theme=radical)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=gokuls235&theme=radical)  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gokuls235&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gokuls235&layout=compact&theme=radical)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=gokuls235&theme=radical)
 ![Trophies](https://github-profile-trophy.vercel.app/?username=gokuls235&theme=radical&no-frame=true&row=1&column=6)
 
 ---
